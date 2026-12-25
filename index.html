@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saga Colisão</title>
+  <meta name="description" content="Cinco homens. Uma máquina capaz de reescrever o passado. Colisão, Revelação e Salvação, de Weney Lima de Araújo.">
+  <meta name="theme-color" content="#07090D">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="img/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/saga.css">
+</head>
+
+<body data-livro="colisao">
+
+  <header class="colisor" id="inicio">
+    <canvas id="colisor" aria-hidden="true"></canvas>
+    <div class="titulo">
+      <h1 id="palavra" aria-live="polite">Colisão</h1>
+    </div>
+    <div class="abaixo">
+      <p class="sub" id="sub">A História em Vertigem</p>
+      <p class="lema" id="lema">Quando os Acontecimentos são frágeis a Realidade pode ser alterada.</p>
+      <button type="button" class="acao" id="provocar">Provocar colisão</button>
+    </div>
+    <dl class="painel" id="painel">
+      <div><dt>Evento histórico</dt><dd>modificado</dd></div>
+      <div><dt>Memória coletiva</dt><dd>ajustada</dd></div>
+      <div><dt>Confiabilidade</dt><dd>98,7%</dd></div>
+    </dl>
+  </header>
+
+  <main>
+
+    <section class="sala" id="sala">
+      <div class="largura">
+        <div class="abre">
+          <h2>Nesta sala não há janelas nem relógios</h2>
+          <p>Em algum lugar da Europa, cinco homens entregam seus celulares na porta e se sentam sempre nas mesmas cadeiras. Juntos, controlam a tecnologia do planeta. Agora querem controlar o passado.</p>
+        </div>
+        <div class="mesa" id="mesa">
+          <div class="tampo"><p id="fala" aria-live="polite">Cinco lugares. Escolha um.</p></div>
+          <button type="button" class="lugar l1" data-fala="Sempre à cabeceira, com um livro antigo de capa de couro. São dele os sistemas que fazem funcionar milhões de computadores.">O Velho</button>
+          <button type="button" class="lugar l2" data-fala="Cercado por anotações e modelos estatísticos. Fez da inteligência artificial o seu império.">O Pesquisador</button>
+          <button type="button" class="lugar l3" data-fala="Inquieto, impaciente. Domina os buscadores e as redes que bilhões de pessoas usam todos os dias.">O Jovem</button>
+          <button type="button" class="lugar l4" data-fala="Terno escuro, nenhum gesto desnecessário. Boa parte da internet só existe porque ele a mantém ligada.">O Elegante</button>
+          <button type="button" class="lugar l5" data-fala="Um mexicano de fala ponderada, dono de cabos que cruzam oceanos. Prefere ouvir antes de dar opinião.">O Homem de Meia-Idade</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="esfera" id="esfera">
+      <div class="largura">
+        <div class="abre">
+          <h2>Quanto da História desapareceria?</h2>
+          <p>No centro da sala gira uma esfera de nomes. Cada um sustenta outros. Retire alguém e veja o que se apaga junto.</p>
+        </div>
+        <div class="globo">
+          <canvas id="globo" aria-hidden="true"></canvas>
+        </div>
+        <div class="nomes" id="nomes" role="group" aria-label="Retirar da História"></div>
+        <p class="leitura" id="leitura" aria-live="polite"><span id="resta">100%</span> <span id="efeito">da História intacta</span></p>
+        <button type="button" class="acao" id="desfazer" disabled>Restaurar a História</button>
+      </div>
+    </section>
+
+    <section class="livro" id="colisao" data-tom="colisao">
+      <div class="largura">
+        <img class="capa" src="img/colisao.jpg" width="1000" height="1545" alt="Capa de Colisão: um homem diante de uma ampulheta que se desfaz">
+        <div class="texto">
+          <h2>Colisão</h2>
+          <p class="sub">A História em Vertigem</p>
+          <blockquote>A maioria das pessoas acredita que a História muda por causa de grandes acontecimentos.</blockquote>
+          <p>Miguel dá aulas de tecnologia em Ceilândia e está de casamento marcado. Um dia, um nome que todo mundo deveria conhecer some dos livros, da internet e da memória das pessoas. Menos da dele.</p>
+          <p>Quanto mais procura uma explicação, mais o mundo muda ao seu redor. E quem mexe no passado já sabe que alguém se lembra.</p>
+          <a class="acao" href="livros/colisao.pdf" download>Baixar Colisão</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="livro" id="revelacao" data-tom="revelacao">
+      <div class="largura">
+        <img class="capa" src="img/revelacao.jpg" width="1000" height="1545" loading="lazy" alt="Capa de Revelação: um jovem de mochila diante de um portal de luz azul">
+        <div class="texto">
+          <h2>Revelação</h2>
+          <p class="sub">A História Fragilizada</p>
+          <blockquote>Gabriel nunca gostou quando alguém o chamava de gênio.</blockquote>
+          <p>Antes das colisões, houve uma ideia. Gabriel acredita que zero e um são pouco para descrever o universo e cria uma nova linguagem para as máquinas, com a ajuda de Miguel e de Thiago, o seu melhor amigo.</p>
+          <p>O convite para trabalhar na Europa parece um sonho. Lá existe um segundo acelerador, que não aparece em mapa nenhum, e gente disposta a tudo para usar o que ele inventou.</p>
+          <a class="acao" href="livros/revelacao.pdf" download>Baixar Revelação</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="livro" id="salvacao" data-tom="salvacao">
+      <div class="largura">
+        <img class="capa" src="img/salvacao.jpg" width="1000" height="1543" loading="lazy" alt="Capa de Salvação: um jovem de mochila diante de um círculo de luz vermelha">
+        <div class="texto">
+          <h2>Salvação</h2>
+          <p class="sub">A História Restaurada</p>
+          <blockquote>A Kairós era a organização que mandava no mundo.</blockquote>
+          <p>Bibliotecários têm poder de polícia. Os livros são guardados por código. Ninguém sente falta de nada, porque ninguém sabe que o mundo já foi outro.</p>
+          <p>Rafael tem quinze anos e a sensação de que falta alguma coisa. Uma psicóloga, Ana Paula, lhe entrega uma missão: conversar com uma inteligência artificial e descobrir se existe alguém ali dentro.</p>
+          <a class="acao" href="livros/salvacao.pdf" download>Baixar Salvação</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="pergunta">Se mudassem a História esta noite, do que você se lembraria?</p>
+    <p class="autor">Weney Lima de Araújo</p>
+  </footer>
+
+  <script src="js/saga.js"></script>
+</body>
+
+</html>
